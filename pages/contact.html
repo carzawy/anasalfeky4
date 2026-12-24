@@ -1,0 +1,522 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact — Anas Alfeky</title>
+
+    <meta
+        name="description"
+        content="Get in touch with Anas Alfeky. Let's discuss ideas, projects, collaborations, and opportunities."
+    >
+
+    <meta name="author" content="Anas Alfeky">
+    <meta name="theme-color" content="#0B0E0F">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contact — Anas Alfeky">
+    <meta
+        property="og:description"
+        content="Have an idea or a project in mind? Let's start a conversation."
+    >
+
+    <link rel="icon" type="image/png" href="../assets/icons/favicon.png">
+
+    <!-- Global Styles -->
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+
+    <!-- Page Styles -->
+    <link rel="stylesheet" href="../css/pages/contact.css">
+
+    <!-- Page Script -->
+    <script type="module" src="../js/pages/contact.js"></script>
+</head>
+
+<body class="contact-page">
+
+    <!-- Accessibility -->
+    <a href="#main-content" class="skip-link">
+        Skip to content
+    </a>
+
+    <!-- Application -->
+    <div id="app">
+
+        <!-- Header -->
+        <div id="site-header"></div>
+
+        <main id="main-content">
+
+            <!-- =========================================
+                 CONTACT HERO
+            ========================================== -->
+
+            <section class="contact-hero">
+
+                <div class="container contact-hero__inner">
+
+                    <div
+                        class="contact-hero__eyebrow"
+                        data-reveal
+                        data-i18n="contact.heroEyebrow"
+                    >
+                        THE BEGINNING OF SOMETHING
+                    </div>
+
+                    <h1
+                        class="contact-hero__title"
+                        data-reveal
+                        data-i18n="contact.heroTitle"
+                    >
+                        LET'S
+                        <span>CONNECT.</span>
+                    </h1>
+
+                    <p
+                        class="contact-hero__description"
+                        data-reveal
+                        data-i18n="contact.heroDescription"
+                    >
+                        Every meaningful project starts with a conversation.
+                        Tell me what you're thinking about, and let's explore
+                        where it could lead.
+                    </p>
+
+                    <div class="contact-hero__meta" data-reveal>
+
+                        <span
+                            class="contact-hero__meta-item"
+                            data-i18n="contact.heroMetaLeft"
+                        >
+                            OPEN THE CONVERSATION
+                        </span>
+
+                        <span
+                            class="contact-hero__meta-item"
+                            data-i18n="contact.heroMetaRight"
+                        >
+                            01 — CONTACT
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =========================================
+                 CONTACT MAIN
+            ========================================== -->
+
+            <section class="contact-main">
+
+                <div class="container">
+
+                    <div class="contact-main__intro" data-reveal>
+
+                        <div
+                            class="contact-main__eyebrow"
+                            data-i18n="contact.mainEyebrow"
+                        >
+                            GET IN TOUCH
+                        </div>
+
+                        <h2
+                            class="contact-main__heading"
+                            data-i18n="contact.mainHeading"
+                        >
+                            Have something
+                            worth building?
+                        </h2>
+
+                        <p
+                            class="contact-main__description"
+                            data-i18n="contact.mainDescription"
+                        >
+                            Whether it's a project, a collaboration, or simply
+                            an interesting idea, I'd love to hear about it.
+                        </p>
+
+                    </div>
+
+
+                    <div class="contact-layout">
+
+                        <!-- =================================
+                             CONTACT FORM
+                        ================================== -->
+
+                        <div class="contact-form-wrapper" data-reveal>
+
+                            <form
+                                class="contact-form"
+                                id="contact-form"
+                                novalidate
+                            >
+
+                                <div class="contact-form__row">
+
+                                    <div class="contact-form__field">
+
+                                        <label
+                                            class="contact-form__label"
+                                            for="contact-name"
+                                            data-i18n="contact.nameLabel"
+                                        >
+                                            YOUR NAME
+                                        </label>
+
+                                        <input
+                                            class="contact-form__input"
+                                            type="text"
+                                            id="contact-name"
+                                            name="name"
+                                            placeholder="How should I call you?"
+                                            autocomplete="name"
+                                            required
+                                            minlength="2"
+                                            maxlength="100"
+                                            data-i18n-placeholder="contact.namePlaceholder"
+                                        >
+
+                                        <span
+                                            class="contact-form__error"
+                                            data-error-for="name"
+                                            aria-live="polite"
+                                        ></span>
+
+                                    </div>
+
+
+                                    <div class="contact-form__field">
+
+                                        <label
+                                            class="contact-form__label"
+                                            for="contact-email"
+                                            data-i18n="contact.emailLabel"
+                                        >
+                                            EMAIL ADDRESS
+                                        </label>
+
+                                        <input
+                                            class="contact-form__input"
+                                            type="email"
+                                            id="contact-email"
+                                            name="email"
+                                            placeholder="you@example.com"
+                                            autocomplete="email"
+                                            required
+                                            maxlength="254"
+                                            data-i18n-placeholder="contact.emailPlaceholder"
+                                        >
+
+                                        <span
+                                            class="contact-form__error"
+                                            data-error-for="email"
+                                            aria-live="polite"
+                                        ></span>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="contact-form__field">
+
+                                    <label
+                                        class="contact-form__label"
+                                        for="contact-subject"
+                                        data-i18n="contact.subjectLabel"
+                                    >
+                                        WHAT'S THIS ABOUT?
+                                    </label>
+
+                                    <select
+                                        class="contact-form__select"
+                                        id="contact-subject"
+                                        name="subject"
+                                        required
+                                    >
+
+                                        <option
+                                            value=""
+                                            selected
+                                            disabled
+                                            data-i18n="contact.subjectPlaceholder"
+                                        >
+                                            Select a topic
+                                        </option>
+
+                                        <option
+                                            value="project"
+                                            data-i18n="contact.subjectProject"
+                                        >
+                                            A new project
+                                        </option>
+
+                                        <option
+                                            value="collaboration"
+                                            data-i18n="contact.subjectCollaboration"
+                                        >
+                                            Collaboration
+                                        </option>
+
+                                        <option
+                                            value="opportunity"
+                                            data-i18n="contact.subjectOpportunity"
+                                        >
+                                            Professional opportunity
+                                        </option>
+
+                                        <option
+                                            value="other"
+                                            data-i18n="contact.subjectOther"
+                                        >
+                                            Something else
+                                        </option>
+
+                                    </select>
+
+                                    <span
+                                        class="contact-form__error"
+                                        data-error-for="subject"
+                                        aria-live="polite"
+                                    ></span>
+
+                                </div>
+
+
+                                <div class="contact-form__field">
+
+                                    <label
+                                        class="contact-form__label"
+                                        for="contact-message"
+                                        data-i18n="contact.messageLabel"
+                                    >
+                                        TELL ME MORE
+                                    </label>
+
+                                    <textarea
+                                        class="contact-form__textarea"
+                                        id="contact-message"
+                                        name="message"
+                                        placeholder="A few words about your idea..."
+                                        required
+                                        minlength="10"
+                                        maxlength="5000"
+                                        rows="5"
+                                        data-i18n-placeholder="contact.messagePlaceholder"
+                                    ></textarea>
+
+                                    <span
+                                        class="contact-form__error"
+                                        data-error-for="message"
+                                        aria-live="polite"
+                                    ></span>
+
+                                </div>
+
+
+                                <!-- Feedback -->
+
+                                <div
+                                    class="contact-success"
+                                    id="contact-success"
+                                    role="status"
+                                    aria-live="polite"
+                                ></div>
+
+                                <div
+                                    class="contact-error"
+                                    id="contact-error"
+                                    role="alert"
+                                    aria-live="assertive"
+                                ></div>
+
+
+                                <!-- Form Footer -->
+
+                                <div class="contact-form__footer">
+
+                                    <p
+                                        class="contact-form__note"
+                                        data-i18n="contact.formNote"
+                                    >
+                                        Your information will only be used
+                                        to respond to your message.
+                                    </p>
+
+                                    <button
+                                        type="submit"
+                                        class="btn btn--primary contact-form__submit"
+                                        id="contact-submit"
+                                    >
+
+                                        <span
+                                            data-i18n="contact.submitButton"
+                                        >
+                                            SEND MESSAGE
+                                        </span>
+
+                                        <svg
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            aria-hidden="true"
+                                        >
+                                            <path
+                                                d="M5 12H19M12 5L19 12L12 19"
+                                                stroke="currentColor"
+                                                stroke-width="1.6"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                            />
+                                        </svg>
+
+                                    </button>
+
+                                </div>
+
+                            </form>
+
+                        </div>
+
+
+                        <!-- =================================
+                             CONTACT INFORMATION
+                        ================================== -->
+
+                        <aside class="contact-info">
+
+                            <div class="contact-info__block">
+
+                                <div
+                                    class="contact-info__label"
+                                    data-i18n="contact.infoLabel"
+                                >
+                                    A NOTE
+                                </div>
+
+                                <p
+                                    class="contact-info__value"
+                                    data-i18n="contact.infoValue"
+                                >
+                                    Good ideas deserve thoughtful conversations.
+                                </p>
+
+                            </div>
+
+
+                            <div class="contact-info__block">
+
+                                <div
+                                    class="contact-info__label"
+                                    data-i18n="contact.projectLabel"
+                                >
+                                    PROJECTS & IDEAS
+                                </div>
+
+                                <p
+                                    class="contact-info__note"
+                                    data-i18n="contact.projectNote"
+                                >
+                                    Share the context, the challenge, or even
+                                    just the first thought. We can take it from there.
+                                </p>
+
+                            </div>
+
+
+                            <div class="contact-info__block">
+
+                                <div
+                                    class="contact-info__label"
+                                    data-i18n="contact.collaborationLabel"
+                                >
+                                    COLLABORATION
+                                </div>
+
+                                <p
+                                    class="contact-info__note"
+                                    data-i18n="contact.collaborationNote"
+                                >
+                                    Interested in working together?
+                                    Tell me a little about what you have in mind.
+                                </p>
+
+                            </div>
+
+
+                            <!-- Decorative Mark -->
+
+                            <div
+                                class="contact-mark"
+                                aria-hidden="true"
+                            >
+
+                                <div class="contact-mark__inner">
+                                    AA
+                                </div>
+
+                            </div>
+
+                        </aside>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- Footer -->
+        <div id="site-footer"></div>
+
+    </div>
+
+
+    <!-- Back To Top -->
+
+    <button
+        class="back-to-top"
+        id="back-to-top"
+        type="button"
+        aria-label="Back to top"
+        data-i18n-aria-label="accessibility.backToTop"
+    >
+
+        <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            aria-hidden="true"
+        >
+            <path
+                d="M12 19V5M5 12L12 5L19 12"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+            />
+        </svg>
+
+    </button>
+
+
+    <!-- Page Transition -->
+
+    <div
+        class="page-transition"
+        id="page-transition"
+        aria-hidden="true"
+    ></div>
+
+</body>
+</html>

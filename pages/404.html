@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Page Not Found — Anas Alfeky</title>
+
+    <meta
+        name="description"
+        content="The page you're looking for doesn't exist or may have been moved."
+    >
+
+    <meta name="author" content="Anas Alfeky">
+    <meta name="robots" content="noindex, follow">
+    <meta name="theme-color" content="#0B0E0F">
+
+    <link
+        rel="icon"
+        type="image/png"
+        href="../assets/icons/favicon.png"
+    >
+
+    <!-- Global Styles -->
+
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+
+    <!-- Page Styles -->
+
+    <link rel="stylesheet" href="../css/pages/404.css">
+
+    <!-- Page Script -->
+
+    <script type="module" src="../js/pages/404.js"></script>
+
+</head>
+
+
+<body class="error-page">
+
+    <!-- Accessibility -->
+
+    <a href="#main-content" class="skip-link">
+        Skip to content
+    </a>
+
+
+    <!-- Application -->
+
+    <div id="app">
+
+        <!-- Header -->
+
+        <div id="site-header"></div>
+
+
+        <!-- Main Content -->
+
+        <main id="main-content">
+
+            <section class="error-hero">
+
+                <div class="container error-hero__inner">
+
+                    <!-- Eyebrow -->
+
+                    <div
+                        class="error-hero__eyebrow"
+                        data-reveal
+                        data-i18n="error.eyebrow"
+                    >
+                        SOMETHING WENT OFF TRACK
+                    </div>
+
+
+                    <!-- Error Number -->
+
+                    <div
+                        class="error-code"
+                        data-reveal
+                        aria-label="404"
+                    >
+
+                        <span class="error-code__digit">
+                            4
+                        </span>
+
+                        <span class="error-code__zero">
+                            0
+
+                            <span
+                                class="error-code__cross"
+                                aria-hidden="true"
+                            ></span>
+
+                        </span>
+
+                        <span class="error-code__digit">
+                            4
+                        </span>
+
+                    </div>
+
+
+                    <!-- Message -->
+
+                    <div class="error-hero__content">
+
+                        <h1
+                            class="error-hero__title"
+                            data-reveal
+                            data-i18n="error.title"
+                        >
+                            THIS PAGE DOESN'T EXIST.
+                        </h1>
+
+                        <p
+                            class="error-hero__description"
+                            data-reveal
+                            data-i18n="error.description"
+                        >
+                            The page you're looking for may have been moved,
+                            removed, or never existed in the first place.
+                        </p>
+
+
+                        <!-- Actions -->
+
+                        <div
+                            class="error-hero__actions"
+                            data-reveal
+                        >
+
+                            <a
+                                href="../index.html"
+                                class="btn btn--primary"
+                                data-i18n="error.homeButton"
+                            >
+                                BACK TO HOMEPAGE
+
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    aria-hidden="true"
+                                >
+                                    <path
+                                        d="M5 12H19M12 5L19 12L12 19"
+                                        stroke="currentColor"
+                                        stroke-width="1.6"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                    />
+                                </svg>
+
+                            </a>
+
+
+                            <a
+                                href="projects.html"
+                                class="btn btn--outline"
+                                data-i18n="error.projectsButton"
+                            >
+                                EXPLORE PROJECTS
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Bottom Meta -->
+
+                    <div
+                        class="error-hero__bottom"
+                        data-reveal
+                    >
+
+                        <span
+                            data-i18n="error.bottomLeft"
+                        >
+                            ERROR CODE — 404
+                        </span>
+
+                        <span
+                            data-i18n="error.bottomRight"
+                        >
+                            LOST IN THE DIGITAL SPACE
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- Footer -->
+
+        <div id="site-footer"></div>
+
+    </div>
+
+
+    <!-- Back To Top -->
+
+    <button
+        class="back-to-top"
+        id="back-to-top"
+        type="button"
+        aria-label="Back to top"
+        data-i18n-aria-label="accessibility.backToTop"
+    >
+
+        <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            aria-hidden="true"
+        >
+
+            <path
+                d="M12 19V5M5 12L12 5L19 12"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+            />
+
+        </svg>
+
+    </button>
+
+
+    <!-- Page Transition -->
+
+    <div
+        class="page-transition"
+        id="page-transition"
+        aria-hidden="true"
+    ></div>
+
+
+</body>
+
+</html>

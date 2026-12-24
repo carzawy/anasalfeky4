@@ -1,0 +1,769 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Project Details — Anas Alfeky</title>
+
+    <meta
+        name="description"
+        content="Explore project details, creative process, technologies, and selected work by Anas Alfeky."
+    >
+
+    <meta name="author" content="Anas Alfeky">
+    <meta name="theme-color" content="#0B0E0F">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Project Details — Anas Alfeky">
+    <meta
+        property="og:description"
+        content="Discover the thinking, process, and details behind selected digital projects."
+    >
+
+    <link rel="icon" type="image/png" href="../assets/icons/favicon.png">
+
+    <!-- Core styles -->
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+
+    <!-- Page styles -->
+    <link rel="stylesheet" href="../css/pages/project-details.css">
+
+    <!-- Page script -->
+    <script type="module" src="../js/pages/project-details.js"></script>
+</head>
+
+
+<body class="project-details-body">
+
+    <!-- Accessibility -->
+    <a href="#main-content" class="skip-link">
+        Skip to content
+    </a>
+
+
+    <!-- Header -->
+    <div id="site-header"></div>
+
+
+    <main
+        class="project-details-page"
+        id="main-content"
+    >
+
+        <!-- =====================================
+             LOADING STATE
+        ====================================== -->
+
+        <section
+            class="project-details-loading"
+            id="project-loading"
+            aria-live="polite"
+        >
+
+            <div class="project-details-loading__content">
+
+                <span
+                    class="project-details-loading__indicator"
+                    aria-hidden="true"
+                ></span>
+
+                <span class="project-details-loading__text">
+                    LOADING PROJECT
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             PROJECT NOT FOUND
+        ====================================== -->
+
+        <section
+            class="project-not-found"
+            id="project-not-found"
+            aria-labelledby="project-not-found-title"
+            hidden
+        >
+
+            <div class="project-not-found__content">
+
+                <span class="project-not-found__code">
+                    404
+                </span>
+
+                <h1
+                    class="project-not-found__title"
+                    id="project-not-found-title"
+                >
+                    Project not found.
+                </h1>
+
+                <p class="project-not-found__description">
+                    The project you're looking for may not exist,
+                    may have been removed, or may no longer be available.
+                </p>
+
+                <a
+                    href="projects.html"
+                    class="btn btn--primary"
+                >
+                    Back to projects
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             PROJECT CONTENT
+        ====================================== -->
+
+        <div
+            id="project-content"
+            hidden
+        >
+
+            <!-- PROJECT HERO -->
+
+            <section
+                class="project-details-hero"
+                id="project-hero"
+            >
+
+                <div
+                    class="project-details-hero__background"
+                    aria-hidden="true"
+                >
+
+                    <img
+                        class="project-details-hero__image"
+                        id="project-hero-image"
+                        src=""
+                        alt=""
+                    >
+
+                    <div class="project-details-hero__overlay"></div>
+
+                </div>
+
+
+                <div class="project-details__container">
+
+                    <a
+                        href="projects.html"
+                        class="project-details-back"
+                    >
+
+                        <span
+                            class="project-details-back__icon"
+                            aria-hidden="true"
+                        >
+                            ←
+                        </span>
+
+                        <span data-project-i18n="backToProjects">
+                            Back to projects
+                        </span>
+
+                    </a>
+
+
+                    <div class="project-details-hero__content">
+
+                        <div class="project-details-hero__eyebrow">
+                            <span data-project-category>
+                                PROJECT CATEGORY
+                            </span>
+                        </div>
+
+
+                        <h1
+                            class="project-details-hero__title"
+                            id="project-title"
+                        >
+                            Project title
+                        </h1>
+
+
+                        <p
+                            class="project-details-hero__description"
+                            id="project-short-description"
+                        >
+                        </p>
+
+
+                        <div class="project-details-hero__meta">
+
+                            <div class="project-details-hero__meta-item">
+
+                                <span
+                                    class="project-details-hero__meta-label"
+                                    data-project-i18n="year"
+                                >
+                                    YEAR
+                                </span>
+
+                                <span
+                                    class="project-details-hero__meta-value"
+                                    data-project-year
+                                >
+                                    —
+                                </span>
+
+                            </div>
+
+
+                            <span
+                                class="project-details-hero__meta-divider"
+                                aria-hidden="true"
+                            ></span>
+
+
+                            <div class="project-details-hero__meta-item">
+
+                                <span
+                                    class="project-details-hero__meta-label"
+                                    data-project-i18n="role"
+                                >
+                                    ROLE
+                                </span>
+
+                                <span
+                                    class="project-details-hero__meta-value"
+                                    data-project-role
+                                >
+                                    —
+                                </span>
+
+                            </div>
+
+
+                            <span
+                                class="project-details-hero__meta-divider"
+                                aria-hidden="true"
+                            ></span>
+
+
+                            <div class="project-details-hero__meta-item">
+
+                                <span
+                                    class="project-details-hero__meta-label"
+                                    data-project-i18n="duration"
+                                >
+                                    DURATION
+                                </span>
+
+                                <span
+                                    class="project-details-hero__meta-value"
+                                    data-project-duration
+                                >
+                                    —
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- PROJECT COVER -->
+
+            <section
+                class="project-cover"
+                id="project-cover-section"
+            >
+
+                <div class="project-details__container">
+
+                    <div class="project-cover__frame">
+
+                        <img
+                            class="project-cover__image"
+                            id="project-cover-image"
+                            src=""
+                            alt=""
+                        >
+
+                    </div>
+
+
+                    <div class="project-cover__caption">
+
+                        <span data-project-i18n="projectPreview">
+                            PROJECT PREVIEW
+                        </span>
+
+                        <span data-project-cover-caption>
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- PROJECT OVERVIEW -->
+
+            <section
+                class="project-details-section"
+                id="project-overview-section"
+            >
+
+                <div class="project-details__container">
+
+                    <div class="project-overview">
+
+                        <div class="project-overview__label">
+
+                            <span class="project-overview__number">
+                                01 / 04
+                            </span>
+
+                            <h2
+                                class="project-overview__heading"
+                                data-project-i18n="overview"
+                            >
+                                Overview
+                            </h2>
+
+                        </div>
+
+
+                        <div class="project-overview__content">
+
+                            <p
+                                class="project-overview__description"
+                                id="project-overview"
+                            >
+                            </p>
+
+                            <p
+                                class="project-overview__description"
+                                id="project-overview-secondary"
+                                hidden
+                            >
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PROJECT INFORMATION -->
+
+                    <div
+                        class="project-information"
+                        id="project-information"
+                    >
+
+                        <div class="project-information__item">
+
+                            <span
+                                class="project-information__label"
+                                data-project-i18n="client"
+                            >
+                                CLIENT
+                            </span>
+
+                            <span
+                                class="project-information__value"
+                                data-project-client
+                            >
+                                —
+                            </span>
+
+                        </div>
+
+
+                        <div class="project-information__item">
+
+                            <span
+                                class="project-information__label"
+                                data-project-i18n="services"
+                            >
+                                SERVICES
+                            </span>
+
+                            <span
+                                class="project-information__value"
+                                data-project-services
+                            >
+                                —
+                            </span>
+
+                        </div>
+
+
+                        <div class="project-information__item">
+
+                            <span
+                                class="project-information__label"
+                                data-project-i18n="platform"
+                            >
+                                PLATFORM
+                            </span>
+
+                            <span
+                                class="project-information__value"
+                                data-project-platform
+                            >
+                                —
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- PROJECT CHALLENGE / SOLUTION -->
+
+            <section
+                class="project-details-section"
+                id="project-story-section"
+            >
+
+                <div class="project-details__container">
+
+                    <div class="project-story">
+
+                        <article class="project-story__item">
+
+                            <span
+                                class="project-story__eyebrow"
+                                data-project-i18n="theChallenge"
+                            >
+                                THE CHALLENGE
+                            </span>
+
+                            <h2
+                                class="project-story__title"
+                                id="project-challenge-title"
+                            >
+                            </h2>
+
+                            <p
+                                class="project-story__description"
+                                id="project-challenge"
+                            >
+                            </p>
+
+                        </article>
+
+
+                        <article class="project-story__item">
+
+                            <span
+                                class="project-story__eyebrow"
+                                data-project-i18n="theApproach"
+                            >
+                                THE APPROACH
+                            </span>
+
+                            <h2
+                                class="project-story__title"
+                                id="project-approach-title"
+                            >
+                            </h2>
+
+                            <p
+                                class="project-story__description"
+                                id="project-approach"
+                            >
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- PROJECT GALLERY -->
+
+            <section
+                class="project-gallery"
+                id="project-gallery-section"
+            >
+
+                <div class="project-details__container">
+
+                    <div class="project-gallery__header">
+
+                        <div class="project-gallery__heading">
+
+                            <span
+                                class="project-gallery__eyebrow"
+                                data-project-i18n="visualExploration"
+                            >
+                                VISUAL EXPLORATION
+                            </span>
+
+                            <h2
+                                class="project-gallery__title"
+                                data-project-i18n="gallery"
+                            >
+                                Behind the work.
+                            </h2>
+
+                        </div>
+
+
+                        <span
+                            class="project-gallery__counter"
+                            id="project-gallery-counter"
+                        >
+                            00 IMAGES
+                        </span>
+
+                    </div>
+
+
+                    <div
+                        class="project-gallery__grid"
+                        id="project-gallery"
+                    >
+                        <!-- Gallery images generated dynamically -->
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- TECHNOLOGIES / TOOLS -->
+
+            <section
+                class="project-stack"
+                id="project-stack-section"
+            >
+
+                <div class="project-details__container">
+
+                    <div class="project-stack__header">
+
+                        <span
+                            class="project-stack__eyebrow"
+                            data-project-i18n="toolsAndTechnologies"
+                        >
+                            TOOLS & TECHNOLOGIES
+                        </span>
+
+                        <h2
+                            class="project-stack__title"
+                            data-project-i18n="builtWith"
+                        >
+                            Built with intention.
+                        </h2>
+
+                    </div>
+
+
+                    <div
+                        class="project-stack__list"
+                        id="project-stack"
+                    >
+                        <!-- Technologies generated dynamically -->
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- EXTERNAL PROJECT LINK -->
+
+            <section
+                class="project-details-section"
+                id="project-visit-section"
+            >
+
+                <div class="project-details__container">
+
+                    <div class="project-visit">
+
+                        <div class="project-visit__content">
+
+                            <span
+                                class="project-visit__eyebrow"
+                                data-project-i18n="experienceIt"
+                            >
+                                EXPERIENCE IT
+                            </span>
+
+                            <h2
+                                class="project-visit__title"
+                                data-project-i18n="visitProject"
+                            >
+                                See it in action.
+                            </h2>
+
+                            <p
+                                class="project-visit__description"
+                                data-project-i18n="visitDescription"
+                            >
+                                Explore the finished project and experience
+                                the result for yourself.
+                            </p>
+
+                        </div>
+
+
+                        <a
+                            class="btn btn--primary project-visit__button"
+                            id="project-live-link"
+                            href="#"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+
+                            <span data-project-i18n="visitWebsite">
+                                Visit website
+                            </span>
+
+                            <span aria-hidden="true">
+                                ↗
+                            </span>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- PREVIOUS / NEXT PROJECT -->
+
+            <section
+                class="project-navigation"
+                id="project-navigation"
+            >
+
+                <div class="project-details__container">
+
+                    <div class="project-navigation">
+
+                        <a
+                            href="projects.html"
+                            class="project-navigation__link"
+                            id="previous-project-link"
+                        >
+
+                            <span
+                                class="project-navigation__label"
+                                data-project-i18n="previousProject"
+                            >
+                                PREVIOUS PROJECT
+                            </span>
+
+                            <span
+                                class="project-navigation__title"
+                                id="previous-project-title"
+                            >
+                                Back to archive
+                            </span>
+
+                            <span
+                                class="project-navigation__arrow"
+                                aria-hidden="true"
+                            >
+                                ←
+                            </span>
+
+                        </a>
+
+
+                        <a
+                            href="projects.html"
+                            class="project-navigation__link project-navigation__link--next"
+                            id="next-project-link"
+                        >
+
+                            <span
+                                class="project-navigation__label"
+                                data-project-i18n="nextProject"
+                            >
+                                NEXT PROJECT
+                            </span>
+
+                            <span
+                                class="project-navigation__title"
+                                id="next-project-title"
+                            >
+                                Explore more
+                            </span>
+
+                            <span
+                                class="project-navigation__arrow"
+                                aria-hidden="true"
+                            >
+                                →
+                            </span>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- Footer -->
+    <div id="site-footer"></div>
+
+
+    <!-- Back to top -->
+    <button
+        type="button"
+        class="back-to-top"
+        id="back-to-top"
+        aria-label="Back to top"
+    >
+        <span aria-hidden="true">↑</span>
+    </button>
+
+
+    <!-- Page transition -->
+    <div
+        class="page-transition"
+        id="page-transition"
+        aria-hidden="true"
+    >
+
+        <div class="page-transition__inner">
+            <span>ANAS.</span>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

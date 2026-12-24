@@ -1,0 +1,397 @@
+
+/* =========================================
+   ANAS ALFEKY
+   DIGITAL SIGNATURE
+   RESPONSIVE SYSTEM — V1.0
+========================================= */
+
+
+/* -----------------------------------------
+   1. LARGE DESKTOP
+   1600px and above
+----------------------------------------- */
+
+@media (min-width: 1600px) {
+    :root {
+        --container-padding: clamp(100px, 8vw, 150px);
+    }
+
+    .container {
+        max-width: 1760px;
+    }
+
+    .section {
+        padding-block: 180px;
+    }
+}
+
+
+/* -----------------------------------------
+   2. LAPTOP
+   1200px – 1599px
+----------------------------------------- */
+
+@media (max-width: 1599px) {
+    :root {
+        --container-padding: clamp(48px, 6vw, 100px);
+    }
+
+    .display-text {
+        font-size: clamp(5rem, 10vw, 9rem);
+    }
+}
+
+
+/* -----------------------------------------
+   3. SMALL LAPTOP
+   901px – 1199px
+----------------------------------------- */
+
+@media (max-width: 1199px) {
+    :root {
+        --container-padding: 48px;
+    }
+
+    .section {
+        padding-block: 100px;
+    }
+
+    .display-text {
+        font-size: clamp(4.5rem, 10vw, 7.5rem);
+    }
+
+    .nav-links {
+        gap: 22px;
+    }
+
+    .nav-link {
+        font-size: 0.65rem;
+    }
+}
+
+
+/* -----------------------------------------
+   4. TABLET
+   701px – 900px
+----------------------------------------- */
+
+@media (max-width: 900px) {
+    :root {
+        --container-padding: 36px;
+        --header-height: 80px;
+    }
+
+    .section {
+        padding-block: 90px;
+    }
+
+    h1 {
+        font-size: clamp(4rem, 12vw, 7rem);
+    }
+
+    h2 {
+        font-size: clamp(2.5rem, 7vw, 4.5rem);
+    }
+
+    .display-text {
+        font-size: clamp(4rem, 12vw, 7rem);
+    }
+
+    .container--wide {
+        width: calc(100% - 48px);
+    }
+
+    .section-heading {
+        gap: 24px;
+    }
+
+    .editorial-card__content {
+        padding: 24px;
+    }
+}
+
+
+/* -----------------------------------------
+   5. MOBILE
+   421px – 700px
+----------------------------------------- */
+
+@media (max-width: 700px) {
+    :root {
+        --container-padding: 24px;
+        --header-height: 76px;
+
+        --space-9: 72px;
+        --space-10: 96px;
+    }
+
+    body {
+        font-size: 0.94rem;
+        line-height: 1.75;
+    }
+
+    .container--wide {
+        width: calc(100% - 32px);
+    }
+
+    .section {
+        padding-block: 76px;
+    }
+
+    .section--compact {
+        padding-block: 48px;
+    }
+
+    h1 {
+        font-size: clamp(3.5rem, 15vw, 6rem);
+        line-height: 0.96;
+    }
+
+    h2 {
+        font-size: clamp(2.3rem, 10vw, 4rem);
+    }
+
+    h3 {
+        font-size: clamp(1.5rem, 7vw, 2.3rem);
+    }
+
+    .display-text {
+        font-size: clamp(3.5rem, 15vw, 6rem);
+        line-height: 0.96;
+    }
+
+    .eyebrow {
+        font-size: 0.65rem;
+        letter-spacing: 0.14em;
+    }
+
+    .section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-bottom: 40px;
+    }
+
+    .section-heading__description {
+        max-width: 100%;
+        margin-top: 16px;
+    }
+
+    .btn {
+        min-height: 52px;
+        padding-inline: 20px;
+        font-size: 0.7rem;
+    }
+
+    .btn--large {
+        min-height: 58px;
+    }
+
+    .editorial-card__media {
+        aspect-ratio: 16 / 11;
+    }
+
+    .editorial-card__content {
+        padding: 20px;
+        gap: 14px;
+    }
+
+    .editorial-card__title {
+        font-size: 1.5rem;
+    }
+
+    .project-row {
+        grid-template-columns: 30px minmax(0, 1fr) 36px;
+        gap: 10px;
+        padding-block: 22px;
+    }
+
+    .project-row__title {
+        font-size: clamp(1.35rem, 6vw, 2rem);
+    }
+
+    .project-row__category {
+        font-size: 0.68rem;
+    }
+
+    .project-row__arrow {
+        width: 34px;
+        height: 34px;
+    }
+
+    .social-link {
+        width: 40px;
+        height: 40px;
+    }
+
+    .scroll-indicator {
+        gap: 8px;
+    }
+
+    .scroll-indicator__track {
+        height: 38px;
+    }
+
+    /* Reduce expensive decorative effects */
+    .float-subtle {
+        animation: none;
+    }
+
+    .hover-scale:hover {
+        transform: none;
+    }
+}
+
+
+/* -----------------------------------------
+   6. SMALL MOBILE
+   320px – 420px
+----------------------------------------- */
+
+@media (max-width: 420px) {
+    :root {
+        --container-padding: 20px;
+    }
+
+    body {
+        font-size: 0.9rem;
+    }
+
+    .section {
+        padding-block: 64px;
+    }
+
+    h1 {
+        font-size: clamp(3rem, 15vw, 4.5rem);
+    }
+
+    h2 {
+        font-size: clamp(2rem, 10vw, 3rem);
+    }
+
+    .display-text {
+        font-size: clamp(3rem, 15vw, 4.5rem);
+    }
+
+    .container--wide {
+        width: calc(100% - 28px);
+    }
+
+    .btn {
+        min-height: 48px;
+        padding-inline: 16px;
+        gap: 9px;
+        font-size: 0.66rem;
+    }
+
+    .link-arrow {
+        font-size: 0.68rem;
+    }
+
+    .link-arrow__icon {
+        width: 30px;
+        height: 30px;
+    }
+
+    .project-row {
+        grid-template-columns: 24px minmax(0, 1fr) 32px;
+        gap: 8px;
+    }
+
+    .project-row__title {
+        font-size: 1.3rem;
+    }
+
+    .project-row__arrow {
+        width: 30px;
+        height: 30px;
+    }
+
+    .editorial-card__content {
+        padding: 16px;
+    }
+
+    .nav-brand {
+        gap: 8px;
+        font-size: 0.78rem;
+    }
+}
+
+
+/* -----------------------------------------
+   7. LANDSCAPE MOBILE
+----------------------------------------- */
+
+@media (max-height: 500px) and (orientation: landscape) {
+    :root {
+        --header-height: 64px;
+    }
+
+    .section {
+        padding-block: 56px;
+    }
+
+    .hero {
+        min-height: 650px;
+    }
+}
+
+
+/* -----------------------------------------
+   8. TOUCH DEVICES
+----------------------------------------- */
+
+@media (hover: none) and (pointer: coarse) {
+    .editorial-card:hover {
+        transform: none;
+    }
+
+    .editorial-card:hover .editorial-card__media img {
+        transform: none;
+    }
+
+    .project-row:hover {
+        padding-inline: 0;
+    }
+
+    .hover-lift:hover,
+    .hover-scale:hover,
+    .hover-rotate:hover {
+        transform: none;
+    }
+}
+
+
+/* -----------------------------------------
+   9. ACCESSIBILITY & DEVICE PREFERENCES
+----------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+    .float-subtle,
+    .rotate-slow {
+        animation: none !important;
+    }
+
+    [data-reveal] {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+
+/* -----------------------------------------
+   10. VERY WIDE SCREENS
+----------------------------------------- */
+
+@media (min-width: 1920px) {
+    body {
+        font-size: 1.05rem;
+    }
+
+    .container {
+        max-width: 1800px;
+    }
+
+    .section {
+        padding-block: 200px;
+    }
+}

@@ -1,0 +1,131 @@
+
+/* =========================================
+   ANAS ALFEKY
+   DIGITAL SIGNATURE
+   DESIGN SYSTEM — V1.0
+========================================= */
+
+:root {
+    /* BACKGROUNDS */
+    --bg-primary: #0B0E0F;
+    --bg-secondary: #151B1C;
+    --bg-tertiary: #1D2525;
+    --bg-elevated: #222B2B;
+
+    /* TEXT */
+    --text-primary: #EAE7DF;
+    --text-secondary: #A6ADA7;
+    --text-muted: #727D78;
+    --text-inverse: #0B0E0F;
+
+    /* ACCENTS */
+    --accent-primary: #B99A55;
+    --accent-secondary: #D4BD83;
+    --accent-soft: rgba(185, 154, 85, 0.12);
+
+    /* BORDERS */
+    --border-primary: rgba(234, 231, 223, 0.13);
+    --border-secondary: rgba(234, 231, 223, 0.07);
+    --border-accent: rgba(185, 154, 85, 0.35);
+
+    /* STATUS */
+    --status-success: #829B83;
+    --status-error: #C16F68;
+
+    /* TYPOGRAPHY */
+    --font-display: "Manrope", sans-serif;
+    --font-body: "Manrope", sans-serif;
+    --font-arabic: "Cairo", sans-serif;
+
+    /* TYPE SCALE */
+    --text-xs: 0.75rem;
+    --text-sm: 0.875rem;
+    --text-base: 1rem;
+    --text-lg: 1.25rem;
+    --text-xl: 1.5rem;
+    --text-2xl: 2rem;
+    --text-3xl: 3rem;
+    --text-display: clamp(4rem, 10vw, 10rem);
+
+    /* LAYOUT */
+    --container-width: 1600px;
+    --container-padding: clamp(22px, 7vw, 112px);
+    --header-height: 92px;
+
+    /* GRID */
+    --grid-gap: clamp(16px, 2vw, 32px);
+    --grid-columns: 12;
+
+    /* SPACING */
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 24px;
+    --space-6: 32px;
+    --space-7: 48px;
+    --space-8: 64px;
+    --space-9: 96px;
+    --space-10: 128px;
+
+    /* RADIUS */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 16px;
+    --radius-xl: 24px;
+    --radius-full: 999px;
+
+    /* MOTION */
+    --ease-smooth: cubic-bezier(.22, 1, .36, 1);
+    --ease-expressive: cubic-bezier(.76, 0, .24, 1);
+
+    --duration-fast: 180ms;
+    --duration-normal: 350ms;
+    --duration-slow: 750ms;
+
+    /* SHADOWS */
+    --shadow-deep: 0 30px 100px rgba(0, 0, 0, .35);
+    --shadow-accent: 0 0 60px rgba(185, 154, 85, .08);
+
+    /* LAYERS */
+    --z-base: 1;
+    --z-content: 10;
+    --z-header: 100;
+    --z-overlay: 500;
+    --z-modal: 1000;
+}
+
+/* =========================================
+   LIGHT THEME
+========================================= */
+
+:root[data-theme="light"] {
+    --bg-primary: #EAE7DF;
+    --bg-secondary: #F4F1EA;
+    --bg-tertiary: #DFDAD0;
+    --bg-elevated: #F7F5EF;
+
+    --text-primary: #151B1C;
+    --text-secondary: #4E5A55;
+    --text-muted: #7A847E;
+    --text-inverse: #F4F1EA;
+
+    --accent-primary: #98752E;
+    --accent-secondary: #B99A55;
+    --accent-soft: rgba(152, 117, 46, .10);
+
+    --border-primary: rgba(21, 27, 28, .14);
+    --border-secondary: rgba(21, 27, 28, .07);
+    --border-accent: rgba(152, 117, 46, .30);
+
+    --shadow-deep: 0 30px 100px rgba(21, 27, 28, .09);
+}
+
+/* =========================================
+   RTL FOUNDATION
+========================================= */
+
+:root[dir="rtl"] {
+    --font-display: "Cairo", sans-serif;
+    --font-body: "Cairo", sans-serif;
+}

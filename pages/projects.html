@@ -1,0 +1,346 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Projects — Anas Alfeky</title>
+
+    <meta
+        name="description"
+        content="Explore selected projects, creative work, and experiments by Anas Alfeky."
+    >
+
+    <meta name="author" content="Anas Alfeky">
+    <meta name="theme-color" content="#0B0E0F">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Projects — Anas Alfeky">
+    <meta
+        property="og:description"
+        content="A collection of selected work, ideas, and digital experiments."
+    >
+
+    <link rel="icon" type="image/png" href="../assets/icons/favicon.png">
+
+    <!-- Core styles -->
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+
+    <!-- Page styles -->
+    <link rel="stylesheet" href="../css/pages/projects.css">
+
+    <!-- Page script -->
+    <script type="module" src="../js/pages/projects.js"></script>
+</head>
+
+<body class="projects-body">
+
+    <!-- Accessibility -->
+    <a href="#main-content" class="skip-link">
+        Skip to content
+    </a>
+
+    <!-- Header -->
+    <div id="site-header"></div>
+
+
+    <main class="projects-page" id="main-content">
+
+        <!-- =========================================
+             PROJECTS HERO
+        ========================================== -->
+
+        <section class="projects-hero" id="projects-hero">
+
+            <div class="projects-hero__background" aria-hidden="true">
+                <div class="projects-hero__glow"></div>
+                <div class="projects-hero__grid"></div>
+            </div>
+
+            <div class="projects-page__container">
+
+                <div class="projects-hero__content">
+
+                    <div class="projects-hero__eyebrow" data-reveal>
+                        <span class="status-indicator"></span>
+                        <span>THE CREATIVE ARCHIVE</span>
+                    </div>
+
+                    <h1 class="projects-hero__title" data-text-reveal>
+                        A collection
+                        <span class="projects-hero__title-accent">
+                            of ideas.
+                        </span>
+                    </h1>
+
+                    <div class="projects-hero__bottom">
+
+                        <p class="projects-hero__description" data-reveal>
+                            A growing collection of digital work, creative
+                            explorations, and ideas brought to life through
+                            design and technology.
+                        </p>
+
+                        <div class="projects-hero__meta" data-reveal>
+                            <span>SELECTED WORK</span>
+                            <span class="projects-hero__meta-line"></span>
+                            <span>2026 — PRESENT</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             PROJECTS ARCHIVE
+        ========================================== -->
+
+        <section class="projects-archive" id="projects-archive">
+
+            <div class="projects-page__container">
+
+                <!-- Archive heading -->
+                <div class="projects-archive__header" data-reveal>
+
+                    <div class="projects-archive__heading">
+
+                        <span class="projects-archive__label">
+                            THE ARCHIVE
+                        </span>
+
+                        <h2 class="projects-archive__title">
+                            Selected work
+                        </h2>
+
+                    </div>
+
+                    <div
+                        class="projects-archive__count"
+                        id="projects-count"
+                        aria-live="polite"
+                    >
+                        <span class="projects-archive__count-number">—</span>
+                        <span class="projects-archive__count-label">
+                            PROJECTS
+                        </span>
+                    </div>
+
+                </div>
+
+
+                <!-- Project filters -->
+                <div class="projects-filters" data-reveal>
+
+                    <span class="projects-filters__label">
+                        FILTER BY
+                    </span>
+
+                    <div
+                        class="projects-filters__list"
+                        role="group"
+                        aria-label="Filter projects"
+                    >
+
+                        <button
+                            type="button"
+                            class="projects-filter is-active"
+                            data-filter="all"
+                            aria-pressed="true"
+                        >
+                            All
+                        </button>
+
+                        <button
+                            type="button"
+                            class="projects-filter"
+                            data-filter="design"
+                            aria-pressed="false"
+                        >
+                            Design
+                        </button>
+
+                        <button
+                            type="button"
+                            class="projects-filter"
+                            data-filter="development"
+                            aria-pressed="false"
+                        >
+                            Development
+                        </button>
+
+                        <button
+                            type="button"
+                            class="projects-filter"
+                            data-filter="experiments"
+                            aria-pressed="false"
+                        >
+                            Experiments
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Projects grid -->
+                <div
+                    class="projects-grid"
+                    id="projects-grid"
+                    aria-live="polite"
+                >
+                    <!--
+                        Project cards will be generated dynamically
+                        from the actual projects data source.
+                    -->
+                </div>
+
+
+                <!-- Empty state -->
+                <div
+                    class="projects-empty"
+                    data-projects-empty
+                    data-reveal
+                >
+
+                    <div class="projects-empty__visual" aria-hidden="true">
+
+                        <span class="projects-empty__visual-number">
+                            00
+                        </span>
+
+                        <span class="projects-empty__visual-line"></span>
+
+                    </div>
+
+                    <div class="projects-empty__content">
+
+                        <span class="projects-empty__eyebrow">
+                            THE STORY IS JUST BEGINNING
+                        </span>
+
+                        <h3 class="projects-empty__title">
+                            Nothing here. Yet.
+                        </h3>
+
+                        <p class="projects-empty__description">
+                            This space is being prepared for future work.
+                            New projects and creative explorations will
+                            appear here as they come to life.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Archive note -->
+                <div class="projects-note" data-reveal>
+
+                    <span class="projects-note__marker">NOTE / 001</span>
+
+                    <p class="projects-note__text">
+                        Every project starts with a question.
+                        The interesting part is discovering where it leads.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             CONTACT CTA
+        ========================================== -->
+
+        <section class="projects-contact" id="projects-contact">
+
+            <div class="projects-page__container">
+
+                <div class="projects-contact__inner" data-reveal>
+
+                    <div class="projects-contact__content">
+
+                        <span class="projects-contact__eyebrow">
+                            HAVE SOMETHING IN MIND?
+                        </span>
+
+                        <h2 class="projects-contact__title">
+                            Let's create
+                            <span>something meaningful.</span>
+                        </h2>
+
+                        <p class="projects-contact__description">
+                            Have an idea, a challenge, or an interesting
+                            opportunity? Let's start a conversation.
+                        </p>
+
+                        <a
+                            href="contact.html"
+                            class="btn btn--primary projects-contact__button"
+                        >
+                            <span>Start a conversation</span>
+                            <span class="btn__icon" aria-hidden="true">
+                                ↗
+                            </span>
+                        </a>
+
+                    </div>
+
+                    <div
+                        class="projects-contact__decoration"
+                        aria-hidden="true"
+                    >
+                        <span class="projects-contact__decoration-text">
+                            LET'S TALK
+                        </span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <div id="site-footer"></div>
+
+
+    <!-- Back to top -->
+    <button
+        type="button"
+        class="back-to-top"
+        id="back-to-top"
+        aria-label="Back to top"
+    >
+        <span aria-hidden="true">↑</span>
+    </button>
+
+
+    <!-- Page transition -->
+    <div
+        class="page-transition"
+        id="page-transition"
+        aria-hidden="true"
+    >
+        <div class="page-transition__inner">
+            <span>ANAS.</span>
+        </div>
+    </div>
+
+</body>
+</html>

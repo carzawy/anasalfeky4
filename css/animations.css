@@ -1,0 +1,498 @@
+
+/* =========================================
+   ANAS ALFEKY
+   DIGITAL SIGNATURE
+   MOTION SYSTEM — V1.0
+========================================= */
+
+
+/* -----------------------------------------
+   1. KEYFRAMES
+----------------------------------------- */
+
+@keyframes fade-in {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fade-up {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fade-down {
+    from {
+        opacity: 0;
+        transform: translateY(-25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fade-left {
+    from {
+        opacity: 0;
+        transform: translateX(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fade-right {
+    from {
+        opacity: 0;
+        transform: translateX(-35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes scale-in {
+    from {
+        opacity: 0;
+        transform: scale(0.92);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes line-reveal {
+    from {
+        transform: scaleX(0);
+    }
+
+    to {
+        transform: scaleX(1);
+    }
+}
+
+@keyframes status-pulse {
+    0% {
+        opacity: 0.7;
+        transform: scale(0.8);
+    }
+
+    100% {
+        opacity: 0;
+        transform: scale(2.2);
+    }
+}
+
+@keyframes scroll-indicator {
+    0% {
+        transform: translateY(-5px);
+        opacity: 0;
+    }
+
+    30% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(12px);
+        opacity: 0;
+    }
+}
+
+@keyframes subtle-float {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes rotate-slow {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes clip-reveal {
+    from {
+        clip-path: inset(0 100% 0 0);
+    }
+
+    to {
+        clip-path: inset(0 0 0 0);
+    }
+}
+
+
+/* -----------------------------------------
+   2. ENTRANCE ANIMATIONS
+----------------------------------------- */
+
+.animate-fade-in {
+    animation: fade-in 900ms var(--ease-smooth) both;
+}
+
+.animate-fade-up {
+    animation: fade-up 900ms var(--ease-smooth) both;
+}
+
+.animate-fade-down {
+    animation: fade-down 800ms var(--ease-smooth) both;
+}
+
+.animate-fade-left {
+    animation: fade-left 900ms var(--ease-smooth) both;
+}
+
+.animate-fade-right {
+    animation: fade-right 900ms var(--ease-smooth) both;
+}
+
+.animate-scale-in {
+    animation: scale-in 1000ms var(--ease-smooth) both;
+}
+
+.animate-line-reveal {
+    transform-origin: left center;
+    animation: line-reveal 1000ms var(--ease-expressive) both;
+}
+
+.animate-clip-reveal {
+    animation: clip-reveal 1200ms var(--ease-expressive) both;
+}
+
+
+/* -----------------------------------------
+   3. STAGGER SYSTEM
+----------------------------------------- */
+
+.stagger-children > * {
+    animation: fade-up 850ms var(--ease-smooth) both;
+}
+
+.stagger-children > *:nth-child(1) {
+    animation-delay: 100ms;
+}
+
+.stagger-children > *:nth-child(2) {
+    animation-delay: 200ms;
+}
+
+.stagger-children > *:nth-child(3) {
+    animation-delay: 300ms;
+}
+
+.stagger-children > *:nth-child(4) {
+    animation-delay: 400ms;
+}
+
+.stagger-children > *:nth-child(5) {
+    animation-delay: 500ms;
+}
+
+.stagger-children > *:nth-child(6) {
+    animation-delay: 600ms;
+}
+
+.delay-100 {
+    animation-delay: 100ms;
+}
+
+.delay-200 {
+    animation-delay: 200ms;
+}
+
+.delay-300 {
+    animation-delay: 300ms;
+}
+
+.delay-400 {
+    animation-delay: 400ms;
+}
+
+.delay-500 {
+    animation-delay: 500ms;
+}
+
+
+/* -----------------------------------------
+   4. SCROLL REVEAL
+----------------------------------------- */
+
+/*
+   JavaScript will add .is-revealed
+   when the element enters the viewport.
+*/
+
+[data-reveal] {
+    opacity: 0;
+    transform: translateY(35px);
+
+    transition:
+        opacity 900ms var(--ease-smooth),
+        transform 900ms var(--ease-smooth);
+}
+
+[data-reveal="left"] {
+    transform: translateX(45px);
+}
+
+[data-reveal="right"] {
+    transform: translateX(-45px);
+}
+
+[data-reveal="scale"] {
+    transform: scale(0.94);
+}
+
+[data-reveal].is-revealed {
+    opacity: 1;
+    transform: translate(0) scale(1);
+}
+
+
+/* -----------------------------------------
+   5. TEXT REVEAL
+----------------------------------------- */
+
+[data-text-reveal] {
+    overflow: hidden;
+}
+
+[data-text-reveal] > span {
+    display: inline-block;
+    transform: translateY(110%);
+
+    transition:
+        transform 1000ms var(--ease-expressive);
+}
+
+[data-text-reveal].is-revealed > span {
+    transform: translateY(0);
+}
+
+
+/* -----------------------------------------
+   6. HOVER MOTION UTILITIES
+----------------------------------------- */
+
+.hover-lift {
+    transition:
+        transform var(--duration-normal) var(--ease-smooth);
+}
+
+.hover-lift:hover {
+    transform: translateY(-6px);
+}
+
+.hover-scale {
+    transition:
+        transform var(--duration-slow) var(--ease-smooth);
+}
+
+.hover-scale:hover {
+    transform: scale(1.035);
+}
+
+.hover-rotate {
+    transition:
+        transform var(--duration-normal) var(--ease-smooth);
+}
+
+.hover-rotate:hover {
+    transform: rotate(8deg);
+}
+
+
+/* -----------------------------------------
+   7. CINEMATIC IMAGE MOTION
+----------------------------------------- */
+
+.image-reveal {
+    position: relative;
+    overflow: hidden;
+    background: var(--bg-tertiary);
+}
+
+.image-reveal img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    opacity: 0;
+    transform: scale(1.08);
+
+    transition:
+        opacity 900ms ease,
+        transform 1400ms var(--ease-smooth);
+}
+
+.image-reveal.is-revealed img {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.image-reveal::after {
+    position: absolute;
+    inset: 0;
+
+    content: "";
+    background: var(--accent-primary);
+
+    transform: scaleX(0);
+    transform-origin: left;
+
+    transition:
+        transform 1100ms var(--ease-expressive);
+}
+
+.image-reveal.is-revealed::after {
+    transform: scaleX(0);
+}
+
+
+/* -----------------------------------------
+   8. SCROLL INDICATOR
+----------------------------------------- */
+
+.scroll-indicator {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.scroll-indicator__label {
+    color: var(--text-muted);
+
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+}
+
+.scroll-indicator__track {
+    position: relative;
+
+    width: 1px;
+    height: 54px;
+
+    overflow: hidden;
+    background: var(--border-primary);
+}
+
+.scroll-indicator__track::after {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 16px;
+
+    content: "";
+    background: var(--accent-primary);
+
+    animation: scroll-indicator 1.8s ease-in-out infinite;
+}
+
+
+/* -----------------------------------------
+   9. DECORATIVE MOTION
+----------------------------------------- */
+
+.float-subtle {
+    animation: subtle-float 6s ease-in-out infinite;
+}
+
+.rotate-slow {
+    animation: rotate-slow 24s linear infinite;
+}
+
+.motion-line {
+    transform: scaleX(0);
+    transform-origin: left;
+
+    transition:
+        transform 900ms var(--ease-expressive);
+}
+
+.motion-line.is-revealed {
+    transform: scaleX(1);
+}
+
+
+/* -----------------------------------------
+   10. PAGE TRANSITION FOUNDATION
+----------------------------------------- */
+
+.page-transition {
+    position: fixed;
+    z-index: var(--z-overlay);
+    inset: 0;
+
+    pointer-events: none;
+    background: var(--bg-primary);
+
+    transform: scaleY(0);
+    transform-origin: bottom;
+
+    transition:
+        transform 650ms var(--ease-expressive);
+}
+
+.page-transition.is-active {
+    transform: scaleY(1);
+}
+
+
+/* -----------------------------------------
+   11. ACCESSIBILITY
+----------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    [data-reveal],
+    [data-text-reveal] > span,
+    .image-reveal img {
+        opacity: 1;
+        transform: none;
+    }
+
+    .image-reveal::after {
+        display: none;
+    }
+}
